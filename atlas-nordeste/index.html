@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas da Cultura Nordestina</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230E5A6C'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23F3F6F8'/%3E%3C/svg%3E">
+  <meta name="description" content="Atlas visual e interativo da cultura nordestina: demografia (IBGE 2022), patrimônio imaterial (IPHAN e UNESCO até 2026) e economia do São João.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="site-header" class="site-header" inert>
+    <a href="#topo" class="brand" id="brand-link">Atlas do Nordeste</a>
+    <div class="header-actions">
+      <button type="button" class="nav-btn nav-btn-ghost" data-open-dialog="dialog-patrimonio">Patrimônio</button>
+      <button type="button" class="nav-btn nav-btn-solid" data-open-dialog="dialog-fontes">Fontes</button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Bloco 1: Palco Parallax 2.5D (5 cenas contínuas) -->
+    <section id="story-track" class="story-track" aria-label="Narrativa visual da cultura nordestina">
+      <div class="story-viewport">
+        <!-- Cena 1: Sertão & Chapada (Abertura com título Z-sandwich) -->
+        <article class="scene" id="scene-1" data-index="0">
+          <div class="layer-frame">
+            <img class="layer-img z-scene" src="assets/layers/s1-sertao.jpg" alt="Horizonte dourado do Sertão nordestino e chapadas ao entardecer" loading="eager">
+            <div class="cover-title-wrap z-title">
+              <h1 class="cover-title">NORDESTE</h1>
+              <p class="cover-sub">Um atlas vivo com 54,7 milhões de habitantes, nove estados e patrimônio reconhecido no mundo.</p>
+            </div>
+            <img class="layer-img z-near blend-fg" src="assets/layers/s1-fg-mandacaru.jpg" alt="" aria-hidden="true" loading="eager">
+          </div>
+        </article>
+
+        <!-- Cena 2: Azulejos e Centros Históricos -->
+        <article class="scene" id="scene-2" data-index="1">
+          <div class="layer-frame">
+            <img class="layer-img z-scene" src="assets/layers/s2-azulejos.jpg" alt="Sobrados coloniais revestidos de azulejos em São Luís e Olinda" loading="eager">
+            <div class="scene-copy copy-top-left ink-dark">
+              <h2>Cidades gravadas em azulejo e pedra</h2>
+              <p>Olinda (1982), Salvador (1985), São Luís (1997) e São Cristóvão (2010) guardam conjuntos coloniais protegidos como Patrimônio Mundial pela UNESCO.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cena 3: Cordel e Xilogravura -->
+        <article class="scene" id="scene-3" data-index="2">
+          <div class="layer-frame">
+            <img class="layer-img z-scene" src="assets/layers/s3-cordel.jpg" alt="Bancada tradicional de xilogravura com matriz entalhada e rolo de tinta" loading="eager">
+            <div class="scene-copy copy-top-left ink-dark">
+              <h2>A palavra que nasce entalhada na madeira</h2>
+              <p>Reconhecida pelo IPHAN em 2018, a Literatura de Cordel conecta poesia oral, impressão popular e a xilogravura de Juazeiro do Norte ao país inteiro.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cena 4: São João Noturno -->
+        <article class="scene" id="scene-4" data-index="3">
+          <div class="layer-frame">
+            <img class="layer-img z-scene" src="assets/layers/s4-saojoao.jpg" alt="Praça histórica iluminada por fogueira e bandeirinhas no São João nordestino" loading="eager">
+            <div class="scene-copy copy-top-center ink-light">
+              <h2>O ciclo junino move bilhões e reúne multidões</h2>
+              <p>Em 2025, o São João movimentou cerca de R$ 7 bilhões no Nordeste. Em 2026, Campina Grande superou 3,4 milhões de visitantes e R$ 800 milhões.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cena 5: Lençóis Maranhenses -->
+        <article class="scene" id="scene-5" data-index="4">
+          <div class="layer-frame">
+            <img class="layer-img z-scene" src="assets/layers/s5-lencois.jpg" alt="Dunas brancas e lagoas verde-petróleo dos Lençóis Maranhenses ao pôr do sol" loading="eager">
+            <div class="scene-copy copy-top-center ink-dark">
+              <h2>Território em movimento, memória permanente</h2>
+              <p>Inscrito pela UNESCO em 2024, o Parque Nacional dos Lençóis Maranhenses soma-se aos registros vivos que seguem crescendo, como os Cocos do Nordeste em 2026.</p>
+              <a href="#atlas-dados" class="cta-inline">Explorar dados e mapas</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Indicador mínimo de progresso no canto inferior direito -->
+        <div class="progress-rail" aria-hidden="true">
+          <span class="progress-fill" id="progress-fill"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloco 2: Dados, Evidências e Visuais Subtrativos -->
+    <section id="atlas-dados" class="data-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Nove estados, 1.794 municípios e uma cultura plural</h2>
+          <p>O Censo 2022 do IBGE contabilizou 54.658.515 moradores no Nordeste (26,9% do Brasil). Alterne os recortes abaixo para inspecionar população e patrimônios por estado.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar estados do Nordeste">
+          <button type="button" class="seg-tab is-active" role="tab" aria-selected="true" data-filter="todos">Todos (9)</button>
+          <button type="button" class="seg-tab" role="tab" aria-selected="false" data-filter="unesco">Com sítio UNESCO (5)</button>
+          <button type="button" class="seg-tab" role="tab" aria-selected="false" data-filter="maiores">Acima de 6 mi hab. (4)</button>
+        </div>
+
+        <div class="data-split">
+          <figure class="visual-frame">
+            <img src="visuals/01_populacao_estados.png" alt="Gráfico de barras com a população dos 9 estados do Nordeste no Censo 2022">
+            <figcaption>População residente por estado no Censo Demográfico 2022 (IBGE). Barras em azul-petróleo sinalizam presença de sítios UNESCO.</figcaption>
+          </figure>
+          <div class="state-table-wrap">
+            <table class="data-table" id="states-table">
+              <thead>
+                <tr>
+                  <th>Estado</th>
+                  <th class="num">População (2022)</th>
+                  <th class="num">Fatia</th>
+                  <th>Patrimônio UNESCO</th>
+                </tr>
+              </thead>
+              <tbody id="states-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloco 3: Linha do Tempo do Patrimônio Imaterial -->
+    <section class="data-section alt-surface">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Vinte e dois anos de registros no patrimônio imaterial</h2>
+          <p>Do Samba de Roda em 2004 à aprovação unânime dos Cocos do Nordeste em 25 de novembro de 2026, nove expressões fundamentais conquistaram salvaguarda federal. Quatro delas possuem reconhecimento duplo pela UNESCO.</p>
+        </div>
+
+        <figure class="visual-frame wide-visual">
+          <img src="visuals/02_linha_do_tempo_patrimonio.png" alt="Linha do tempo dos registros IPHAN e UNESCO do Nordeste entre 2004 e 2026">
+          <figcaption>Registros federais (IPHAN) e internacionais (UNESCO) de bens culturais imateriais do Nordeste. Fontes: Bem Brasileiro / IPHAN, MinC e UNESCO.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Bloco 4: Anatomia da Sanfona & Economia do São João -->
+    <section class="data-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Da engenharia da sanfona à economia das festas juninas</h2>
+          <p>As Matrizes Tradicionais do Forró (IPHAN, 2021) sustentam uma cadeia cultural que mobiliza artesãos, músicos, turismo e dezenas de setores urbanos no meio do ano.</p>
+        </div>
+
+        <div class="data-split reverse-split">
+          <figure class="visual-frame">
+            <img src="visuals/03_sanfona_anatomia.png" alt="Diagrama ilustrado com a anatomia da sanfona tradicional nordestina">
+            <figcaption>Componentes centrais da sanfona no tripé sonoro com zabumba e triângulo. Fotografia de estúdio combinada com anotações vetoriais.</figcaption>
+          </figure>
+          <div class="metrics-stack">
+            <div class="metric-row">
+              <h3>Ciclo junino regional (2025)</h3>
+              <p class="metric-val">R$ 7 bilhões</p>
+              <p class="metric-note">Estimativa agregada de movimentação econômica das festas de São João no Nordeste (Folha PE, jun/2026).</p>
+            </div>
+            <div class="metric-row">
+              <h3>Campina Grande (PB) em 2026</h3>
+              <p class="metric-val">R$ 800 milhões+</p>
+              <p class="metric-note">Mais de 3,4 milhões de visitantes em 33 noites (acima dos R$ 742 mi registrados em 2025, Prefeitura de Campina Grande).</p>
+            </div>
+            <div class="metric-row">
+              <h3>Caruaru (PE) em 2025</h3>
+              <p class="metric-val">R$ 737 milhões</p>
+              <p class="metric-note">4 milhões de pessoas em 65 dias e 27 polos. No estado de Pernambuco, o São João 2026 somou R$ 1,46 bilhão.</p>
+            </div>
+            <div class="metric-row">
+              <h3>Turismo aéreo regional (2025)</h3>
+              <p class="metric-val">70,0% em 3 estados</p>
+              <p class="metric-note">Bahia (28,1%), Pernambuco (25,8%) e Ceará (16,2%) concentraram os desembarques domésticos no Nordeste (BNB/ETENE, 2026).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Atlas da Cultura Nordestina</p>
+        <p class="footer-copy">Projeto editorial e de dados construído com pesquisa em fontes primárias brasileiras, visuais subtrativos e cenas narrativas em parallax.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="text-action" data-open-dialog="dialog-patrimonio">Lista de sítios UNESCO</button>
+        <button type="button" class="text-action" data-open-dialog="dialog-fontes">Referências oficiais</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Patrimônio UNESCO -->
+  <dialog id="dialog-patrimonio" class="atlas-dialog" aria-labelledby="dlg-patrimonio-title">
+    <div class="dialog-head">
+      <h2 id="dlg-patrimonio-title">Sítios do Patrimônio Mundial no Nordeste</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Fechar">Fechar</button>
+    </div>
+    <div class="dialog-body">
+      <p>Em julho de 2026, o Brasil alcançou 26 sítios inscritos na Lista do Patrimônio Mundial da UNESCO. Abaixo estão os registros situados na região Nordeste:</p>
+      <table class="data-table compact">
+        <thead>
+          <tr>
+            <th class="num">Ano</th>
+            <th>Sítio</th>
+            <th>UF</th>
+            <th>Tipo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="num">1982</td><td>Centro Histórico de Olinda</td><td>PE</td><td>Cultural</td></tr>
+          <tr><td class="num">1985</td><td>Centro Histórico de Salvador</td><td>BA</td><td>Cultural</td></tr>
+          <tr><td class="num">1991</td><td>Parque Nacional Serra da Capivara</td><td>PI</td><td>Cultural</td></tr>
+          <tr><td class="num">1997</td><td>Centro Histórico de São Luís</td><td>MA</td><td>Cultural</td></tr>
+          <tr><td class="num">1999</td><td>Costa do Descobrimento</td><td>BA / ES</td><td>Natural</td></tr>
+          <tr><td class="num">2001</td><td>Fernando de Noronha e Atol das Rocas</td><td>PE / RN</td><td>Natural</td></tr>
+          <tr><td class="num">2010</td><td>Praça de São Francisco em São Cristóvão</td><td>SE</td><td>Cultural</td></tr>
+          <tr><td class="num">2024</td><td>Parque Nacional dos Lençóis Maranhenses</td><td>MA</td><td>Natural</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </dialog>
+
+  <!-- Modal: Fontes -->
+  <dialog id="dialog-fontes" class="atlas-dialog" aria-labelledby="dlg-fontes-title">
+    <div class="dialog-head">
+      <h2 id="dlg-fontes-title">Fontes primárias consultadas</h2>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Fechar">Fechar</button>
+    </div>
+    <div class="dialog-body">
+      <ul class="source-list">
+        <li><a href="https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/ba9e3c5e6ba08cd72e3d00f06d3886da.pdf" target="_blank" rel="noopener">IBGE: Censo Demográfico 2022 (agregados preliminares)</a></li>
+        <li><a href="https://bcr.iphan.gov.br/" target="_blank" rel="noopener">IPHAN: Plataforma Bem Brasileiro (Patrimônio Imaterial)</a></li>
+        <li><a href="https://bcr.iphan.gov.br/acoes-de-salvaguarda/registro-dos-cocos-do-nordeste-como-patrimonio-cultural-do-brasil/" target="_blank" rel="noopener">IPHAN: Registro dos Cocos do Nordeste (25 nov 2026)</a></li>
+        <li><a href="https://www.gov.br/iphan/pt-br/sala-de-imprensa/notas-e-avisos-de-pauta/teatros-da-amazonia-sao-reconhecidos-pela-unesco-como-patrimonio-mundial" target="_blank" rel="noopener">IPHAN / MinC: Lista atualizada de sítios UNESCO no Brasil (jul 2026)</a></li>
+        <li><a href="https://www.unesco.org/pt/articles/bumba-meu-boi-do-maranhao-agora-e-patrimonio-cultural-imaterial-da-humanidade" target="_blank" rel="noopener">UNESCO: Bumba Meu Boi do Maranhão (2019)</a></li>
+        <li><a href="https://campinagrande.pb.gov.br/o-maior-sao-joao-do-mundo-edicao-2026-do-evento-registra-movimentacao-economica-superior-a-r-800-milhoes/" target="_blank" rel="noopener">Prefeitura de Campina Grande: Balanço econômico São João 2026</a></li>
+        <li><a href="https://www.folhape.com.br/economia/sao-joao-de-pernambuco-movimenta-r-146-bilhao-e-registra-maior/498247/" target="_blank" rel="noopener">Folha PE: Impacto do São João de Pernambuco 2026</a></li>
+        <li><a href="https://www.bnb.gov.br/s482-dspace/bitstream/123456789/2353/1/2026_ETM_21_Turismo.pdf" target="_blank" rel="noopener">BNB / ETENE Macro n. 21: Turismo nordestino em 2025 (fev 2026)</a></li>
+      </ul>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

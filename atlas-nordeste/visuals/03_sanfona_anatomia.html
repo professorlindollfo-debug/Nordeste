@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 960px; height: 640px;
+    background: #FFFFFF;
+    color: #111111;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    overflow: hidden;
+  }
+  .frame {
+    position: relative;
+    width: 960px; height: 640px;
+    padding: 44px 56px 36px 56px;
+  }
+  h1 {
+    font-size: 25px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2;
+    color: #111111;
+  }
+  .stage {
+    position: relative;
+    width: 848px; height: 470px;
+    margin-top: 12px;
+  }
+  .sanfona {
+    position: absolute;
+    left: 164px; top: 38px;
+    width: 520px; height: auto;
+    mix-blend-mode: multiply;
+  }
+  svg.leaders {
+    position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+  }
+  .callout {
+    position: absolute;
+    width: 196px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #575B5F;
+  }
+  .callout strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 650;
+    color: #111111;
+    margin-bottom: 2px;
+  }
+  .note {
+    position: absolute;
+    left: 56px; right: 56px; bottom: 32px;
+    font-size: 12.5px; color: #575B5F; line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+<div class="frame">
+  <h1>Anatomia da sanfona nas matrizes tradicionais do forró</h1>
+  <div class="stage">
+    <img class="sanfona" src="sanfona_studio.jpg" alt="Sanfona tradicional nordestina">
+    <svg class="leaders" viewBox="0 0 848 470" xmlns="http://www.w3.org/2000/svg">
+      <!-- Baixaria (left buttons) -->
+      <circle cx="352" cy="236" r="4" fill="#0F5C6E"/>
+      <polyline points="352,236 226,184 196,184" fill="none" stroke="#8C969E" stroke-width="1"/>
+      <!-- Fole (bellows) -->
+      <circle cx="420" cy="148" r="4" fill="#0F5C6E"/>
+      <polyline points="420,148 420,56 446,56" fill="none" stroke="#8C969E" stroke-width="1"/>
+      <!-- Correias de couro -->
+      <circle cx="316" cy="232" r="4" fill="#0F5C6E"/>
+      <polyline points="316,232 232,364 196,364" fill="none" stroke="#8C969E" stroke-width="1"/>
+      <!-- Teclado (keys) -->
+      <circle cx="520" cy="198" r="4" fill="#0F5C6E"/>
+      <polyline points="520,198 628,164 652,164" fill="none" stroke="#8C969E" stroke-width="1"/>
+      <!-- Grade acústica (carved wooden grille) -->
+      <circle cx="486" cy="252" r="4" fill="#0F5C6E"/>
+      <polyline points="486,252 624,352 652,352" fill="none" stroke="#8C969E" stroke-width="1"/>
+    </svg>
+
+    <div class="callout" style="left: 0; top: 162px; text-align: right;">
+      <strong>Baixaria (botões)</strong>
+      Sustenta acordes e marcação grave do baião, xote e xaxado.
+    </div>
+    <div class="callout" style="left: 0; top: 342px; text-align: right;">
+      <strong>Correias de couro</strong>
+      Distribuem o peso para tocar de pé nos arraiás e trios.
+    </div>
+    <div class="callout" style="left: 454px; top: 34px; width: 280px;">
+      <strong>Fole</strong>
+      Pressionado para conduzir a dinâmica e o fôlego das frases melódicas.
+    </div>
+    <div class="callout" style="left: 658px; top: 142px; width: 190px;">
+      <strong>Teclado</strong>
+      Executa melodias e contrapontos agudos sobre zabumba e triângulo.
+    </div>
+    <div class="callout" style="left: 658px; top: 330px; width: 190px;">
+      <strong>Grade acústica</strong>
+      Projeta o timbre característico da sanfona de palhetas livres.
+    </div>
+  </div>
+  <p class="note">No registro das Matrizes Tradicionais do Forró (IPHAN, 2021), a sanfona forma com zabumba e triângulo o tripé sonoro difundido por Luiz Gonzaga e mestres do Nordeste.</p>
+</div>
+</body>
+</html>
